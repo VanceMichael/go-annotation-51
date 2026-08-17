@@ -82,6 +82,7 @@ var validTransitions = map[BookingStatus][]BookingStatus{
 	StatusCustomsCleared: {StatusLoaded, StatusFallback, StatusCancelled},
 	StatusLoaded:         {StatusDeparted, StatusFallback, StatusCancelled},
 	StatusDeparted:       {StatusDelivered, StatusOverdue},
+	StatusOverdue:        {StatusDelivered},
 	StatusWaitlisted:     {StatusSlotMatched, StatusFallback, StatusCancelled},
 	StatusFallback:       {StatusSlotMatched, StatusCancelled},
 }
